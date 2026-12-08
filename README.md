@@ -1,36 +1,31 @@
-# Operations Architecture & Systems Portfolio
+# Operations and Process Documentation Portfolio
 
-A curated repository of production-ready Standard Operating Procedures (SOPs), operational frameworks, and workflow architectures designed to eliminate execution bottlenecks and institutional drag.
+A collection of Standard Operating Procedures (SOPs), process workflows, and documentation templates. Each piece focuses on plain instructions, clear ownership, flat file organization, and verifiable records.
 
----
+## Core Focus
 
-## Core Capabilities
+* **SOP and Checklist Design:** Converting rough field notes and unstructured workflows into numbered, single-action steps with clear owners, triggers, and expected results.
+* **Records and Metadata Governance:** Structuring files in flat repositories using metadata tags for fast lookup, version control, and audit readiness.
+* **Repeatable Handoffs:** Defining inputs, review gates, and exit criteria so teams can execute tasks consistently across remote or async schedules.
 
-* **5-Day SOP Sprints:** Converting unstructured memos, Loom recordings, and fragmented notes into execution-ready checklists.
-* **Process Standardization:** Flat documentation architectures with clear ownership and zero nested clutter.
-* **Workflow Logic:** Designing auditable, async-first operational handoffs for growing businesses.
+## Portfolio Contents
 
----
+| Document | File | Purpose | Tools |
+| :--- | :--- | :--- | :--- |
+| **SOP Template** | [sop-template.md](./sop-template.md) | Reusable layout for single-owner, step-by-step procedures | Markdown, VS Code, GitHub |
+| **Process Template** | [process-template.md](./process-template.md) | Reusable layout for multi-role workflows, approvals, and record retention | Markdown, VS Code, GitHub |
+| **Ductless Drain Pan Cleaning SOP** | [sample-ductless-drain-pan-sop.md](./sample-ductless-drain-pan-sop.md) | Field service procedure with scope limits, safety checks, and dummy data | Markdown, VS Code, GitHub |
+| **HVAC System Inspection SOP** | [sample-hvac-inspection-sop.md](./sample-hvac-inspection-sop.md) | Combined inspection checklist and sample log using dummy data | Markdown, VS Code, GitHub |
 
-## Operational Artifacts
+## Documentation Standards
 
-| Document | Objective | Format / Stack |
-| :--- | :--- | :--- |
-| **Client Intake & Qualification** | Standardized 3-tier lead screening protocol | Markdown / Automation Webhooks |
-| **Contractor Onboarding Playbook** | 24-hour self-guided operational orientation | Markdown / Flat Schema |
-| **Incident Escalation Tree** | Tiered incident classification and response matrix | Markdown / Decision Logic |
+1. **Imperative Steps:** Write numbered steps with one clear action per step.
+2. **Plain Language:** Use direct words over jargon so anyone on the team can follow the procedure.
+3. **Flat Structure:** Keep repositories flat and rely on clear titles and metadata instead of nested folders.
+4. **Sanitized Examples:** All sample documents use fictional company names, dummy IDs, and illustrative figures.
 
----
+## Contact
 
-## Operating Principles
-
-1. **Active Over Passive:** Concrete verbs and explicit operational thresholds over corporate jargon.
-2. **Flat Over Nested:** Information architecture designed to be located and executed in under 30 seconds.
-3. **Auditability:** Every workflow includes defined inputs, clear trigger events, and verifiable exit criteria.
-
----
-
-## Connect
-
-* **LinkedIn:** [Insert your LinkedIn URL here]
-* **Email:** [Insert your direct contact email here]
+* **GitHub:** https://github.com/jerrybensonjr/operations-portfolio
+* **LinkedIn:** https://www.linkedin.com/in/jerry-benson-22627355)
+* **Email:** Jerry.Benson.Jr@gmail.com
